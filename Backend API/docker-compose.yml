@@ -1,0 +1,15 @@
+version: "1.0"
+
+
+services: 
+  web:
+    image: video-downloader
+    container_name: video-downloader
+    volumes: 
+      - ./tmp:/tmp
+    ports: 
+      - "8000:8000"
+    environment:
+      - ENDPOINT=http://localhost:8000
+      - COOKIES=/etc/secrets/cookies.txt
+      - FILES=/tmp

@@ -1,0 +1,32 @@
+{
+  "name": "bot_refresh_cookies",
+  "version": "1.0.0",
+  "description": "this BOT will refresh VideoDownloader Cookies automatically",
+  "keywords": [
+    "BOT",
+    "cookies",
+    "automate"
+  ],
+  "license": "ISC",
+  "author": "javier solis",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --headed",
+    "dev": "nodemon",
+    "build": "rimraf ./dist && tsc",
+    "start": "npm run build && node dist/app.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3",
+    "nodemon": "^3.1.11",
+    "rimraf": "^6.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "cron": "^4.4.0",
+    "dotenv": "^17.2.3"
+  }
+}
